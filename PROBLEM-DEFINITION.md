@@ -3,15 +3,12 @@
 Nowadays, cloth is basic need for everyone.since, cloth folding is much tedious and time consuming work to do and due to heavy strength of hostel students vindya hostel needs a cloth folding machine which is portable,efficient,easily maintainable,less power consuming and which is of cost effective and highly productive.
 
 ### 1.1 Some basic questions and answers:
-|Sl.no|Question|Answer|O/F/C|
-|-----|--------|------|-----|
-
-
-1 | what kind of function does the machine do? | Folding |   | yes |  
--- | -- | -- | -- | -- | --
-2 | what type of clothes does the machine folds? | Shirts |   |   | yes
-3 | Type of machine? | compact | yes |   |  
-4 | What is the size of the machine? | 1.5 feet x 1.5 feet x 1.5 feet |   |   | yes
+|Sl.no|Question|Answer|O|F|C|
+|-----|--------|------|-|-|-|
+|1|what kind of function does the machine do? |Folding||yes||
+|2|what type of clothes does the machine folds?|Shirts|||yes|
+|3| Type of machine?|compact|yes||| 
+4 | What is the size of the machine?|1.5 feet x 1.5 feet x 1.5 feet|   |   |yes|
 5 | what is the weight of the machine? | 3 kg |   |   | yes
 6 |do u want the machine to be less sound proof|yes|   |   |yes  
 7 | how much is the power consumption? | power shoud not be consumed more | yes |   |  
