@@ -5,7 +5,7 @@ Nowadays, cloth is basic need for everyone.since, cloth folding is much tedious 
 ### 1.1 Some basic questions and answers:
 |Sl.no|Question|Answer|O/F/C|
 |-----|--------|------|-----|
-|01||||
+|01|what kind of function does the machine do ?|||
 |02||||
 |03||||   
 |04||||
