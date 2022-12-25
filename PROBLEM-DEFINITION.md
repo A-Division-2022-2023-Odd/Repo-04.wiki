@@ -5,7 +5,7 @@ Nowadays, cloth is basic need for everyone.since, cloth folding is much tedious 
 ### 1.1 Some basic questions and answers:
 |Sl.no|Question|Answer|O/F/C|
 |-----|--------|------|---|
-|1|what kind of function does the machine do? |Folding||function||
+|1|what kind of function does the machine do? |Folding|function|
 |2|what type of clothes does the machine folds?|Shirts|||constraint|
 |3| Type of machine?|compact|objective  ||| 
 4 | What is the size of the machine?|1.5 feet x 1.5 feet x 1.5 feet|   |   | constraint |
