@@ -5,24 +5,24 @@ Nowadays, cloth is basic need for everyone.since, cloth folding is much tedious 
 ### 1.1 Some basic questions and answers:
 |Sl.no|Question|Answer|O|F|C|
 |-----|--------|------|-|-|-|
-|1|what kind of function does the machine do? |Folding||yes||
-|2|what type of clothes does the machine folds?|Shirts|||yes|
-|3| Type of machine?|compact|yes||| 
-4 | What is the size of the machine?|1.5 feet x 1.5 feet x 1.5 feet|   |   |yes|
-5 | what is the weight of the machine? | 3 kg |   |   | yes
-6 |do u want the machine to be less sound proof|yes|   |   |yes  
-7 | how much is the power consumption? | power shoud not be consumed more | yes |   |  
-8 | Which type of indicator is used to sense cloths | light |   | yes |  
-9 | how many cloths can be folded at a time? | one |   |   | yes
-10 | how much should be the budget? | 5000rs |   |   | yes
-11 | backup battery? | yes | yes |   |  
-12 | which color do you prefer for the product? | black | yes |   |  
-13 | any safety system required ? | yes | yes |   |  
-14 | portable or non-portable? | portable | yes |   |  
-15 | automatic or semi-automatic? | semi-automatic | yes |   |  
-16 | any indication required at the end of the folding completion? | yes |   | yes |  
-17 | which method of dispensing the cloth you prefer? | slide | yes |   |  
-18 | do u want the machine to be stable while working|yes|yes||
+|1|what kind of function does the machine do? |Folding||function||
+|2|what type of clothes does the machine folds?|Shirts|||constraint|
+|3| Type of machine?|compact|objective  ||| 
+4 | What is the size of the machine?|1.5 feet x 1.5 feet x 1.5 feet|   |   | constraint |
+5 | what is the weight of the machine? | 3 kg |   |   | constraint
+6 |do u want to store the cloth?|yes|   |function |
+7 | how much is the power consumption? | power shoud not be consumed more | objective |   |  
+8 | do want any indication  to sense clothes? | yes |   |function  |  
+9 | how many cloths can be folded at a time? | one |   |   |constraint
+10 | how much should be the budget? | 5000rs |   |   |constraint
+11 | backup battery? | yes | objective |   |  
+12 | which color do you prefer for the product? | black | |   | constraint
+13 | do u want any indication for replacement of cloth?| yes | |function|  
+14 | portable or non-portable? | portable |objective  |   |  
+15 | automatic or semi-automatic? | semi-automatic||function|  
+16 | any indication required at the end of the folding completion? | yes |   |function |  
+17 | do u want any indication to check the warm or cold condition of the cloth? |yes|  |function
+18 | do u want the machine to be stable while working?|yes|  objective||
 
 
 
