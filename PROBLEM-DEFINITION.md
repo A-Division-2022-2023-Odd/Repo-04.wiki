@@ -3,8 +3,8 @@
 Nowadays, cloth is basic need for everyone.since, cloth folding is much tedious and time consuming work to do and due to heavy strength of hostel students vindya hostel needs a cloth folding machine which is portable,efficient,easily maintainable,less power consuming and which is of cost effective and highly productive.
 
 ### 1.1 Some basic questions and answers:
-|Sl.no|Question|Answer|O|F|C|
-|-----|--------|------|-|-|-|
+|Sl.no|Question|Answer|O/F/C|
+|-----|--------|------|---|
 |1|what kind of function does the machine do? |Folding||function||
 |2|what type of clothes does the machine folds?|Shirts|||constraint|
 |3| Type of machine?|compact|objective  ||| 
@@ -19,10 +19,10 @@ Nowadays, cloth is basic need for everyone.since, cloth folding is much tedious 
 12 | which color do you prefer for the product? | black | |   | constraint
 13 | do u want any indication for replacement of cloth?| yes | |function|  
 14 | portable or non-portable? | portable |objective  |   |  
-15 | automatic or semi-automatic? | semi-automatic|objective||  
+15 | automatic or semi-automatic? | semi-automatic|function||  
 16 | any indication required at the end of the folding completion? | yes |   |function |  
 17 | do u want any indication to check the warm or wet condition of the cloth? |yes|  |function
-18 | do u want the machine to be stable while working?|yes|  objective||
+
 
 
 
@@ -36,7 +36,8 @@ Nowadays, cloth is basic need for everyone.since, cloth folding is much tedious 
 |05|backup battery 
 
 PROBLEM DEFINITION VERSION 1.1(
-Objective version):design a compact,less power consuming,portable,semi-automatic,highly efficient,backup battery providing machine,which can be easily maintainable.
+Objective version):
+Design a compact, less power consuming , portable , semi-automatic , highly efficient , backup battery providing machine , which can be easily maintainable.
 
 
 
@@ -51,7 +52,8 @@ Objective version):design a compact,less power consuming,portable,semi-automatic
 |04|indication for replacement of cloth
 |05|storing the cloth
 
-PROBLEM DEFINITION VERSION 1.2(function version):design a cloth folding g machine which folds a cloth,and has the provision of indication  for sensing the cloth,indication for each successive cloth fold and indication for replacement of the cloth and should store the cloth.
+PROBLEM DEFINITION VERSION 1.2(function version):
+Design a cloth folding g machine which folds a cloth and has the provision of indication  for sensing the cloth , indication for each successive cloth fold and indication for replacement of the cloth and should store the cloth.
 
 
 
@@ -69,7 +71,8 @@ PROBLEM DEFINITION VERSION 1.2(function version):design a cloth folding g machin
 |06|colour of the machine
 
 
-PROBLEM DEFINITION VERSION 1.3(Constraint version):design a cloth folding machine which folds shirts and the size of machine should be 1.5feet×1.5feet×1.5feet,the weight of machine should be 3kg,budget of machine should be 5000rs,color of the machine should be black.
+PROBLEM DEFINITION VERSION 1.3(Constraint version):
+Design a cloth folding machine which folds shirts and the size of machine should be 1.5feet×1.5feet×1.5feet,the weight of machine should be 3kg,budget of machine should be 5000rs,color of the machine should be black.
 
 
 
