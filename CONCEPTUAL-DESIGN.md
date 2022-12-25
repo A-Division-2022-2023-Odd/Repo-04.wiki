@@ -14,9 +14,7 @@
 ||indication for replacement of the cloth|
 
 ## 2.2 FUNCTION TREE:
-
-
-
+![Screenshot_20221226_085025](https://user-images.githubusercontent.com/119793429/209481186-0f8bb9b3-c3e9-4b2e-b49d-be4e7f92d1db.png)
 ## 2.3 ESTABLISHING MORPHOLOGICAL CHART:
 
 
