@@ -13,19 +13,19 @@
 |storing and replacement of the cloth|the cloth gets stored|
 ||indication for replacement of the cloth|
 
-2.2FUNCTION TREE:
+## 2.2 FUNCTION TREE:
 
 
-##2.3 ESTABLISHING MORPHOLOGICAL CHART:
+## 2.3 ESTABLISHING MORPHOLOGICAL CHART:
 
 
-##2.4 SUB SYSTEMS IDENTIFIED: 
+## 2.4 SUB SYSTEMS IDENTIFIED: 
 1.Sensing unit
 2.Folding unit
 3.Dispencing unit
 4.Storing and refilling unit
 
-##DESIGNS
+## DESIGNS
 DESIGN 1:MECHANISM USED:
 DESIGN 2:MECHANISM USED:
 DESIGN 3:MECHANISM USED:
