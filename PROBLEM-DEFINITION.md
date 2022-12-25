@@ -25,7 +25,7 @@ Nowadays, cloth is basic need for everyone.since, cloth folding is much tedious 
 15 | automatic or semi-automatic? | semi-automatic | yes |   |  
 16 | any indication required at the end of the folding completion? | yes |   | yes |  
 17 | which method of dispensing the cloth you prefer? | slide | yes |   |  
-18 | do u want the machine to be stable while working|yes|
+18 | do u want the machine to be stable while working|yes|yes||
 
 
 
