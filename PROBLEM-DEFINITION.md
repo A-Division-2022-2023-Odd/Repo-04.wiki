@@ -36,6 +36,8 @@ Nowadays, cloth is basic need for everyone.since, cloth folding is much tedious 
 
 PROBLEM DEFINITION VERSION 1.1(
 Objective version):
+
+
 Design a compact, less power consuming , portable , semi-automatic , highly efficient , backup battery providing machine , which can be easily maintainable.
 
 
@@ -52,6 +54,8 @@ Design a compact, less power consuming , portable , semi-automatic , highly effi
 |05|storing the cloth
 
 PROBLEM DEFINITION VERSION 1.2(function version):
+
+
 Design a cloth folding g machine which folds a cloth and has the provision of indication  for sensing the cloth , indication for each successive cloth fold and indication for replacement of the cloth and should store the cloth.
 
 
@@ -71,6 +75,8 @@ Design a cloth folding g machine which folds a cloth and has the provision of in
 
 
 PROBLEM DEFINITION VERSION 1.3(Constraint version):
+
+
 Design a cloth folding machine which folds shirts and the size of machine should not exceed 1.5feet×1.5feet×1.5feet,the weight of machine should be less than 3kg,budget of machine should not be more 5000rs and the color of the machine should be black.
 
 
