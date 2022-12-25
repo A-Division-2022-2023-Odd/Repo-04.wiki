@@ -26,14 +26,15 @@ Nowadays, cloth is basic need for everyone.since, cloth folding is much tedious 
 ### 1.2 Objectives to construct a cloth folding machine:
 |sl.no|OBJECTIVES|
 |-----|----------|
-|01||
-|02||
-|03||
-|04||
-|05||
+|01||The machine should compactible
+|02||colour of the machine is black
+|03||The machine should portable
+|04||The machine is semiautomatic
+|05||The machine should have backup battery
 
 PROBLEM DEFINITION VERSION 1.1(
-Objective version):
+Objective version):Design a semiautomatic cloth folding machine which is compactible, portable, for users . 
+The colour of the machine is black and which also contain backup battery.
 
 
 
