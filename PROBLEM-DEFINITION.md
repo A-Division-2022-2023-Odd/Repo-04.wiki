@@ -12,14 +12,14 @@ Nowadays, cloth is basic need for everyone.since, cloth folding is much tedious 
 5 | what is the weight of the machine? | 3 kg  | constraint|
 6 |do u want to store the cloth?|yes|function |
 7 | how much is the power consumption? | power shoud not be consumed more | objective   |  
-8 | do want any indication  to sense clothes? | yes |   |function  |  
+8 | do want any indication  to sense clothes? | yes  |function  |  
 9 | how many cloths can be folded at a time? | one  |constraint|
-10 | how much should be the budget? | 5000rs |   |constraint|
+10 | how much should be the budget? | 5000rs   |constraint|
 11 | backup battery? | yes | objective | 
 12 | which color do you prefer for the product? | black  | constraint|
 13 | do u want any indication for replacement of cloth?| yes|function|  
 14 | portable or non-portable? | portable |objective  |  
-15 | automatic or semi-automatic? | semi-automatic|function||  
+15 | automatic or semi-automatic? | semi-automatic|function| 
 16 | any indication required at the end of the folding completion? | yes |function |  
 17 | do u want any indication to check the warm or wet condition of the cloth? |yes|function|
 
