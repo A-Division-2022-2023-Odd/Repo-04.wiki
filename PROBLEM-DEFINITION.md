@@ -5,36 +5,19 @@ Nowadays, cloth is basic need for everyone.since, cloth folding is much tedious 
 ### 1.1 Some basic questions and answers:
 |Sl.no|Question|Answer|O/F/C|
 |-----|--------|------|-----|
-|01|what kind of function does the machine do ?|||
-|02||||
-|03||||   
-|04||||
-|05||||
-|06||||
-|07||||  
-|08||||
-|09|||| 
-|10||||
-|11||||
-|12||||
-|13||||
-|14||||
-|15||||
-|16||||
-|17||||
+
 
 ### 1.2 Objectives to construct a cloth folding machine:
 |sl.no|OBJECTIVES|
 |-----|----------|
-|01||The machine should compactible
-|02||colour of the machine is black
-|03||The machine should portable
-|04||The machine is semiautomatic
-|05||The machine should have backup battery
+|01|
+|02|
+|03|
+|04|
+|05|
 
 PROBLEM DEFINITION VERSION 1.1(
-Objective version):Design a semiautomatic cloth folding machine which is compactible, portable, for users . 
-The colour of the machine is black and which also contain backup battery.
+Objective version):
 
 
 
