@@ -21,7 +21,7 @@ Nowadays, cloth is basic need for everyone.since, cloth folding is much tedious 
 14 | portable or non-portable? | portable |objective  |   |  
 15 | automatic or semi-automatic? | semi-automatic||function|  
 16 | any indication required at the end of the folding completion? | yes |   |function |  
-17 | do u want any indication to check the warm or cold condition of the cloth? |yes|  |function
+17 | do u want any indication to check the warm or wet condition of the cloth? |yes|  |function
 18 | do u want the machine to be stable while working?|yes|  objective||
 
 
