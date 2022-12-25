@@ -19,7 +19,7 @@ Nowadays, cloth is basic need for everyone.since, cloth folding is much tedious 
 12 | which color do you prefer for the product? | black | |   | constraint
 13 | do u want any indication for replacement of cloth?| yes | |function|  
 14 | portable or non-portable? | portable |objective  |   |  
-15 | automatic or semi-automatic? | semi-automatic||function|  
+15 | automatic or semi-automatic? | semi-automatic|objective||  
 16 | any indication required at the end of the folding completion? | yes |   |function |  
 17 | do u want any indication to check the warm or wet condition of the cloth? |yes|  |function
 18 | do u want the machine to be stable while working?|yes|  objective||
@@ -29,14 +29,14 @@ Nowadays, cloth is basic need for everyone.since, cloth folding is much tedious 
 ### 1.2 Objectives to construct a cloth folding machine:
 |sl.no|OBJECTIVES|
 |-----|----------|
-|01|
-|02|
-|03|
-|04|
-|05|
+|01|compact 
+|02|power consumption 
+|03|portable
+|04|semi-automatic 
+|05|backup battery 
 
 PROBLEM DEFINITION VERSION 1.1(
-Objective version):
+Objective version):design a compact,less power consuming,portable,semi-automatic,highly efficient,backup battery providing machine,which can be easily maintainable.
 
 
 
@@ -45,13 +45,13 @@ Objective version):
 ### 1.3 Identity the functions:
 |sl.no|FUNCTIONS|
 |-----|---------|
-|01|
-|02|
-|03|
-|04|
-|05|
+|01|cloth folding 
+|02|indication for sensing the cloth
+|03|indication for each successive cloth fold
+|04|indication for replacement of cloth
+|05|storing the cloth
 
-PROBLEM DEFINITION VERSION 1.2(function version):
+PROBLEM DEFINITION VERSION 1.2(function version):design a cloth folding g machine which folds a cloth,and has the provision of indication  for sensing the cloth,indication for each successive cloth fold and indication for replacement of the cloth and should store the cloth.
 
 
 
@@ -61,13 +61,15 @@ PROBLEM DEFINITION VERSION 1.2(function version):
 ### 1.4 Identify the constraints:
 |sl.no|CONSTRAINTS|
 |-----|-----------|
-|01|
-|02|
-|03|
-|04|
-|05|
+|01|shirts
+|02|size of the machine
+|03|weight of the machine 
+|04|how many cloth can be folded at once
+|05|budget of the machine
+|06|colour of the machine
 
-PROBLEM DEFINITION VERSION 1.3(Constraint version):
+
+PROBLEM DEFINITION VERSION 1.3(Constraint version):design a cloth folding machine which folds shirts and the size of machine should be 1.5feet×1.5feet×1.5feet,the weight of machine should be 3kg,budget of machine should be 5000rs,color of the machine should be black.
 
 
 
