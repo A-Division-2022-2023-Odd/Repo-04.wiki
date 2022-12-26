@@ -25,37 +25,24 @@
 
 DESIGN 1 JUSTIFICATION:
 |OBJECTIVES|DESIGN 1|JUSTIFICATION|
-|----------|- ------|---------|   
-
-Task 3 : Justification for the scores given
---
-Design No.1  | Objective | Score Allocated | Justification for the Score |   |  
- | compactibility| | 0| | similar to the datum |     
-|backup battery| | 0 | |similar to the datum |     
+|----------|- ------|---------|  
+| compactibility|  0| | similar to the datum |     
+|backup battery|  0 | |similar to the datum |     
 |Portability | 0 | |weight of the machine is more |     
 |semi automatic | - | |more use of manual working |     
 |Cost | 0 | |the exceed amount is more |   |  
-|score|
+|score + |
+|score - |
+|total |
 
 DESIGN 2 JUSTIFICATION:
 |OBJECTIVES|DESIGN 1|JUSTIFICATION| for the score|
-|----------|--------|-------------|
-|COMpactibility|
-
-Task 3 : Justification for the scores given
---
-Design No.1 | Objective | Score Allocated | Justification for the Score |   |  
- | compactibility |  
-backup battery | |  
-Portability |   
-semi automatic |  
-Cost | |  
-
-
-|BACKUP BATTERY|
-|PORTABILITY|
-|SEMI-AUTOMATIC|
-|COST|
+|----------|--------|-------------| 
+| compactibility | 7 |carriable | 
+|backup battery | 6 | in case of power cut|  
+|Portability |5 | it can be portable |   
+|semi automatic |6 | it is used   
+| Cost | 8 | goes to the budget| 
 |SCORE+||
 |SCORE-||
 |TOTAL ||
@@ -63,11 +50,11 @@ Cost | |  
 DESIGN 3 JUSTIFICATION:
 |OBJECTIVES|DESIGN 1|JUSTIFICATION|
 |----------|--------|-------------|
-|COMPACTIBILITY|
-|BACKUP BATTERY|
-|PORTABILITY|
-|SEMI-AUTOMATIC|
-|COST|
+|COMPACTIBILITY| - | it is user friendly|
+|BACKUP BATTERY| 0 | it can used |
+|PORTABILITY| 0 |similar to the datum|
+|SEMI-AUTOMATIC| 0 |  the system is complicated |
+|COST| 0 |it is okay| 
 |SCORE+||
 |SCORE-||
 |TOTAL ||
