@@ -35,7 +35,7 @@ DESIGN 1:MECHANISM USED:
 
 
 
-DESIGN 2:MECHANISM USED:flipping of flip board-DC Motor(Electromagnetic induction),Ir sensor-works on optics principle.
+DESIGN 2:MECHANISM USED:flipping of flip board-DC MOTOR(Electromagnetic induction),ir sensor-works on optics principle.
 ![WhatsApp Image 2022-12-26 at 10 33 57 AM (1)](https://user-images.githubusercontent.com/119793429/209508879-a30306a1-e58c-4e28-b880-f2315380923d.jpeg)
 
 
