@@ -86,25 +86,25 @@ DESIGN NUMBER:1
 ## 3.6 INTERACTION DETAILS:
 |SUBSYSTEM 1|SUBSYSTEM 2|SUBSYSTEM 3|SUBSYSTEM 4|
 |-----------|-----------|-----------|-----------|
-|SPATIAL||||
-|DATA||||
-|MATERIAL||||
+|SPATIAL|-|-|-|
+|DATA|yes|-|-|
+|MATERIAL|yes|-|-|
 
 |SUBSYSTEM 2|SUBSYSTEM 1|SUBSYSTEM 3|SUBSYSTEM 4|
 |-----------|-----------|-----------|-----------|
-|SPATIAL||||
-|DATA||||
-|MATERIAL||||
+|SPATIAL|-|yes-||
+|DATA|yes|-|yes|
+|MATERIAL|-|-|-|
 
 |SUBSYSTEM 3|SUBSYSTEM 1|SUBSYSTEM 2|SUBSYSTEM 4|
 |-----------|-----------|-----------|-----------|
-|SPATIAL||||
-|DATA||||
-|MATERIAL||||
+|SPATIAL|yes|-|-|
+|DATA|-|-|-|
+|MATERIAL|-|yes|-|
 
 |SUBSYSTEM 4|SUBSYSTEM 1|SUBSYSTEM 2|SUBSYSTEM 3|
 |-----------|-----------|-----------|-----------|
-|SPATIAL||||
-|DATA||||
-|MATERIAL||||
+|SPATIAL|-|-|-|
+|DATA|yes|yes|-|
+|MATERIAL|-|-|-|
 
