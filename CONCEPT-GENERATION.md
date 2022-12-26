@@ -38,7 +38,7 @@ DESIGN 1 JUSTIFICATION:
 DESIGN 2 JUSTIFICATION:
 |OBJECTIVES|DESIGN 1|JUSTIFICATION|
 |----------|--------|-------------|
-|COMPACTIBILITY|8     there is better safety
+|COMpactibility|0| similar to the datum|
 |BACKUP BATTERY|
 |PORTABILITY|
 |SEMI-AUTOMATIC|
