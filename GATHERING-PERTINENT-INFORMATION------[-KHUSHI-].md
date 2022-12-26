@@ -54,11 +54,17 @@ So that small scale industries , house holds and hostel and afford the machines
 COMPONENTS USED --
 
 1.DC MOTORS | 2 |
+
 2.SPUR GEARS | 3|
+
 3.FLIP (FOAM) BOARDS|3|
+
 4.SUPPORT GUIDE BARS|4|
+
 5.CONTROL PANEL TO ON/OFF
+
 6.ARDINO BOARD
+
 7.JUMPER WIRES
 
 
