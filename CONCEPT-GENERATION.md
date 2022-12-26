@@ -21,23 +21,23 @@
 ## 3.3 PUGH CHART:
 |OBJECTIVES|WEIGHTS|DESIGN 1|DESIGN 2|DESIGN 3 |DESIGN 4|
 |----------|-------|--------|--------|---------|--------|
-|COMPACTIBILITY|9|||||
-|BACKUP BATTERY|5|||||
-|PORTABILITY|3|||||
-|SEMI-AUTOMATIC|6|||||
-|COST|8|||||
-|SCORE+|||||
-|SCORE-|||||
-|TOTAL |||||
+|COMPACTIBILITY|9|0|DATUM|0|-|
+|BACKUP BATTERY|5|0|DATUM|+|+|
+|PORTABILITY|3|0|DATUM|0|0|
+|SEMI-AUTOMATIC|6|-|DATUM|-|0|
+|COST|8|0|DATUM|+|0|
+|SCORE+|31|0|DATUM|13|5|
+|SCORE-|0|-6|DATUM|-6|-9|
+|TOTAL|31 |-6|DATUM|7|-4|
 
 DESIGN 1 JUSTIFICATION:
 |OBJECTIVES|DESIGN 1|JUSTIFICATION|
 |----------|--------|-------------| 
-|COMPACTIBILITY| | |
-|BACKUP BATTERY|  |  |
-|PORTABILITY| ||
-|SEMI-AUTOMATIC| |   |
-|COST|||   
+|COMPACTIBILITY| 0 |similar to the datum|
+|BACKUP BATTERY| 0| similar to the datum  |
+|PORTABILITY|0|weight of the is more|
+|SEMI-AUTOMATIC|- | more usage of manual took place  |
+|COST|DATUM|for refernce|   
 |score + |
 |score - |
 |total |
@@ -45,11 +45,11 @@ DESIGN 1 JUSTIFICATION:
 DESIGN 2 JUSTIFICATION:
 |OBJECTIVES|DESIGN 2|JUSTIFICATION| 
 |----------|--------|-------------|
-|COMPACTIBILITY| | |
-|BACKUP BATTERY|  |  |
-|PORTABILITY| ||
-|SEMI-AUTOMATIC| |   |
-|COST|||  
+|COMPACTIBILITY|DATUM | for reference|
+|BACKUP BATTERY| DATUM |for reference  |
+|PORTABILITY|DATUM for reference||
+|SEMI-AUTOMATIC|DATUM | for reference  |
+|COST|DATUM|for reference|  
 |SCORE+||
 |SCORE-||
 |TOTAL ||
