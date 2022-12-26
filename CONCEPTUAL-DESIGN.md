@@ -3,14 +3,11 @@
 |FUNCTIONS FROM USER'S PERSPECTIVE|FUNCTIONS FROM DESIGNER'S PERSPECTIVE|
 |---------------------------------|-------------------------------------|
 |Folding the cloth|sensor gets on to indicate on state of machine|
-||senses the cloth|
-||senses the proper allignment of the cloth|
-||flipping of foam board|
-||orderwise flipping|
-||movement of hinges for proper flippage|
-|dicpencing of the cloth|indication for each successive cloth fold|
+|dispencing of the cloth|senses the cloth|
+|storing and replacement of the cloth|flipping of cloth|
+||indication for each successive cloth fold|
 ||dispencing of the cloth|
-|storing and replacement of the cloth|the cloth gets stored|
+||storage unit|
 ||indication for replacement of the cloth|
 
 ## 2.2 FUNCTION TREE:
