@@ -5,23 +5,23 @@ Nowadays, cloth is basic need for everyone.since, cloth folding is much tedious 
 ### 1.1 Some basic questions and answers:
 |Sl.no|Question|Answer|O/F/C|
 |-----|--------|------|---|
-|1|what kind of function does the machine do? |Folding|function|
-|2|what type of clothes does the machine folds?|Shirts|constraint|
-|3| Type of machine?|compact|objective| 
+|1|What kind of function does the machine do? |Folding|function|
+|2|What type of clothes does the machine folds?|Shirts|constraint|
+|3| Which type  of machine do you want?|compact|objective| 
 4 | What is the size of the machine?|1.5 feet x 1.5 feet x 1.5 feet| constraint |
-5 | what is the weight of the machine? | 3 kg  | constraint|
-6 |do u want to store the cloth?|yes|function |
-7 | how much is the power consumption? | power shoud not be consumed more | objective   |  
-8 | do want any indication  to sense clothes? | yes  |function  |  
-9 | how many cloths can be folded at a time? | one  |constraint|
-10 | how much should be the budget? | 5000rs   |constraint|
-11 | backup battery? | yes | objective | 
-12 | which color do you prefer for the product? | black  | constraint|
-13 | do u want any indication for replacement of cloth?| yes|function|  
-14 | portable or non-portable? | portable |objective  |  
-15 | automatic or semi-automatic? | semi-automatic|function| 
-16 | any indication required at the end of the folding completion? | yes |function |  
-17 | do u want any indication to check the warm or wet condition of the cloth? |yes|function|
+5 | What is the weight of the machine? | 3 kg  | constraint|
+6 |Do you want to store the cloth?|yes|function |
+7 | How much is the power consumption? | power shoud not be consumed more | objective   |  
+8 | Do want any indication  to sense clothes? | yes  |function  |  
+9 | How many cloths can be folded at a time? | one  |constraint|
+10 | How much should be the budget? | 5000rs   |constraint|
+11 |Do you want backup battery? | yes | objective | 
+12 | Which color do you prefer for the product? | black  | constraint|
+13 | Do u want any indication for replacement of cloth?| yes|function|  
+14 | Do you portable or non-portable? | portable |objective  |  
+15 |Do you want the machine automatic or semi-automatic? | semi-automatic|function| 
+16 | Do you want any indication required at the end of the folding completion? | yes |function |  
+17 | Do you want any indication to check the warm or wet condition of the cloth? |yes|function|
 
     **    BASIC SURVEY** 
 Table 2: Observation from a literature survey
