@@ -1,7 +1,14 @@
 ## 3.1 DESIGNS
   DESIGN 1:
-  DESIGN 2:
+
+![WhatsApp Image 2022-12-26 at 8 59 53 AM](https://user-images.githubusercontent.com/119793429/209559640-055a4bf9-325f-4cc4-9541-c91893be7c1f.jpeg)
+
+
+  DESIGN 2:![WhatsApp Image 2022-12-26 at 10 33 57 AM](https://user-images.githubusercontent.com/119793429/209559511-d8940bd9-ede6-425d-bb95-d42f3bec365f.jpeg)
+
   DESIGN 3:
+![WhatsApp Image 2022-12-26 at 8 59 53 AM (2)](https://user-images.githubusercontent.com/119793429/209559809-56b64a4b-c661-488b-bb74-13f9a917f675.jpeg)
+
   DESIGN 4:
 ## 3.2 ASSIGN WIEGHTS TO THE OBJECTIVES:
 |OBJECTIVES|WEIGHTS|
@@ -72,7 +79,9 @@ DESIGN 4 JUSTIFICATION:
 |TOTAL ||
 
 ## 3.4 SELEECTED DESIGN:
-DESIGN NUMBER :
+![WhatsApp Image 2022-12-26 at 8 59 53 AM](https://user-images.githubusercontent.com/119793429/209559640-055a4bf9-325f-4cc4-9541-c91893be7c1f.jpeg)
+
+DESIGN NUMBER:1
 ## 3.5 PRODUCT ARCHITECTURE:
 ## 3.6 INTERACTION DETAILS:
 |SUBSYSTEM 1|SUBSYSTEM 2|SUBSYSTEM 3|SUBSYSTEM 4|
