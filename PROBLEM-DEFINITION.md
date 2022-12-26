@@ -23,15 +23,15 @@ Nowadays, cloth is basic need for everyone.since, cloth folding is much tedious 
 16 | any indication required at the end of the folding completion? | yes |function |  
 17 | do u want any indication to check the warm or wet condition of the cloth? |yes|function|
 
-        BASIC SURVEY 
+    **    BASIC SURVEY** 
 Table 2: Observation from a literature survey
 
-Sl.No | Observation from Surveys | Requirements |
--- | -- | --
-1. | Weight of Machine | It should not exceed 3 kgs|
-2. | No of cloths folded at a time | The machine should fold 1 cloth at a time|
-3. | Cost | Machine should be built with minimum budget not exceed 5000|
-4. | Materials to be used | Materials used to build must be affordable and easy to use|
+|Sl.No | Observation from Surveys | Requirements |
+|-- | -- | -- |
+|1. | Weight of Machine | It should not exceed 3 kgs|
+|2. | No of cloths folded at a time | The machine should fold 1 cloth at a time|
+|3. | Cost | Machine should be built with minimum budget not exceed 5000|
+|4. | Materials to be used | Materials used to build must be affordable and easy to use|
 
 
 
