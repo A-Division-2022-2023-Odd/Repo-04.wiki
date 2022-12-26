@@ -2,16 +2,18 @@
 
 |FUNCTIONS FROM USER'S PERSPECTIVE|FUNCTIONS FROM DESIGNER'S PERSPECTIVE|
 |---------------------------------|-------------------------------------|
-|Folding the cloth|sensor gets on to indicate on state of machine|
-|dispencing of the cloth|senses the cloth|
-|storing and replacement of the cloth|flipping of cloth|
-||indication for each successive cloth fold|
-||dispencing of the cloth|
-||storage unit|
-||indication for replacement of the cloth|
+|Folding the cloth|Sensor gets on to indicate on state of machine|
+|Dispescing of the cloth|Indication for checking wet or warm condition of cloth|
+|Storing and replacement of the cloth|Senses the cloth|
+||Flipping of cloth|
+||Indication for each successive cloth fold|
+||Dispensing of the cloth|
+||Storage unit|
+||Indication for replacement of the cloth|
 
 ## 2.2 FUNCTION TREE:
-![Screenshot_20221226_085025](https://user-images.githubusercontent.com/119793429/209481186-0f8bb9b3-c3e9-4b2e-b49d-be4e7f92d1db.png)
+![Screenshot 2022-12-26 171451](https://user-images.githubusercontent.com/119793429/209502522-a443311d-72e9-46c0-9e1a-ed53eb483ef4.png)
+
 ## 2.3 ESTABLISHING MORPHOLOGICAL CHART:
 
 
