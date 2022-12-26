@@ -15,6 +15,8 @@
 ![Screenshot 2022-12-26 171451](https://user-images.githubusercontent.com/119793429/209502522-a443311d-72e9-46c0-9e1a-ed53eb483ef4.png)
 
 ## 2.3 ESTABLISHING MORPHOLOGICAL CHART:
+![image](https://user-images.githubusercontent.com/119562707/209506696-c4add92a-9bb8-4ada-ae12-a396859e9bd7.png)
+
 
 
 ## 2.4 SUB SYSTEMS IDENTIFIED: 
