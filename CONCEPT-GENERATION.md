@@ -25,7 +25,12 @@
 
 DESIGN 1 JUSTIFICATION:
 |OBJECTIVES|DESIGN 1|JUSTIFICATION|
-|----------|- --------|--------|  
+|----------|- --------|--------| 
+|COMPACTIBILITY| | |
+|BACKUP BATTERY|  |  |
+|PORTABILITY| ||
+|SEMI-AUTOMATIC| |   |
+|COST|||   
 |score + |
 |score - |
 |total |
@@ -33,7 +38,11 @@ DESIGN 1 JUSTIFICATION:
 DESIGN 2 JUSTIFICATION:
 |OBJECTIVES|DESIGN 1|JUSTIFICATION| for the score|
 |----------|--------|-------------|
- 
+|COMPACTIBILITY| | |
+|BACKUP BATTERY|  |  |
+|PORTABILITY| ||
+|SEMI-AUTOMATIC| |   |
+|COST|||  
 |SCORE+||
 |SCORE-||
 |TOTAL ||
