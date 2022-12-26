@@ -3,7 +3,7 @@
 |FUNCTIONS FROM USER'S PERSPECTIVE|FUNCTIONS FROM DESIGNER'S PERSPECTIVE|
 |---------------------------------|-------------------------------------|
 |Folding the cloth|Sensor gets on to indicate on state of machine|
-|Dispescing of the cloth|Indication for checking wet or warm condition of cloth|
+|Dispensing of the cloth|Indication for checking wet or warm condition of cloth|
 |Storing and replacement of the cloth|Senses the cloth|
 ||Flipping of cloth|
 ||Indication for each successive cloth fold|
