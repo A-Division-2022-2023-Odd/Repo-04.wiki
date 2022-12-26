@@ -55,17 +55,17 @@ COMPONENTS USED --
 
 1.DC MOTORS | 2 |
 
-2.SPUR GEARS | 3|
+2.Spur gears | 3|
 
-3.FLIP (FOAM) BOARDS|3|
+3.Flip (foam) board|3|
 
-4.SUPPORT GUIDE BARS|4|
+4.Support guide bar|4|
 
-5.CONTROL PANEL TO ON/OFF
+5.Control panel off/on
 
-6.ARDINO BOARD
+6.Arduino board
 
-7.JUMPER WIRES
+7.Jumper wires
 
 
 
