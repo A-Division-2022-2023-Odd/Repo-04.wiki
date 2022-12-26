@@ -25,12 +25,12 @@ Nowadays, cloth is basic need for everyone.since, cloth folding is much tedious 
 
         Table 2: Observation from a literature survey
 
-Sl.No | Observation from Surveys | Requirements
+Sl.No | Observation from Surveys | Requirements |
 -- | -- | --
-1. | Weight of Machine | It should not exceed 3 kgs
-2. | No of cloths folded at a time | The machine should fold 1 cloth at a time
-3. | Cost | Machine should be built with minimum budget not exceed 5000
-4. | Materials to be used | Materials used to build must be affordable and easy to use
+1. | Weight of Machine | It should not exceed 3 kgs|
+2. | No of cloths folded at a time | The machine should fold 1 cloth at a time|
+3. | Cost | Machine should be built with minimum budget not exceed 5000|
+4. | Materials to be used | Materials used to build must be affordable and easy to use|
 
 
 
@@ -75,7 +75,7 @@ Design a cloth folding g machine which folds a cloth and has the provision of in
 ### 1.4 Identify the constraints:
 |sl.no|CONSTRAINTS|
 |-----|-----------|
-|01|shirts
+|01| only shirts
 |02|size of the machine
 |03|weight of the machine 
 |04|how many cloth can be folded at once
