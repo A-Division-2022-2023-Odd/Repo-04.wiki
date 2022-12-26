@@ -21,13 +21,26 @@
 
 ## 2.4 SUB SYSTEMS IDENTIFIED: 
 1.Sensing unit
+
 2.Folding unit
+
 3.Dispencing unit
+
 4.Storing and refilling unit
+
 
 ## DESIGNS
 DESIGN 1:MECHANISM USED:
 ![WhatsApp Image 2022-12-26 at 8 59 53 AM (2)](https://user-images.githubusercontent.com/119793429/209503802-5263b67a-a609-4a12-987b-d970a6b8966b.jpeg)
+MAJOR DESIGN POINTS CONSIDERS
+1.Simple design
+2.Machine can also be used by unskilled labour
+3.Maintance is very less
+4.Saves the time by folding cloths neat and in uniform size
+5.Manufacturing cost is very low 
+So that small scale industries , house holds and hostel and afford the machines
+6. it reduces the human effort
+Working priciple:
 
 
 DESIGN 2:MECHANISM USED:
