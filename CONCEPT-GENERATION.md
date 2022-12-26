@@ -36,7 +36,7 @@ DESIGN 1 JUSTIFICATION:
 |total |
 
 DESIGN 2 JUSTIFICATION:
-|OBJECTIVES|DESIGN 1|JUSTIFICATION| 
+|OBJECTIVES|DESIGN 2|JUSTIFICATION| 
 |----------|--------|-------------|
 |COMPACTIBILITY| | |
 |BACKUP BATTERY|  |  |
@@ -48,7 +48,7 @@ DESIGN 2 JUSTIFICATION:
 |TOTAL ||
 
 DESIGN 3 JUSTIFICATION:
-|OBJECTIVES|DESIGN 1|JUSTIFICATION|
+|OBJECTIVES|DESIGN 3|JUSTIFICATION|
 |----------|--------|-------------|
 |COMPACTIBILITY| - | it is user friendly|
 |BACKUP BATTERY| 0 | it can used |
@@ -60,7 +60,7 @@ DESIGN 3 JUSTIFICATION:
 |TOTAL ||
 
 DESIGN 4 JUSTIFICATION:
-|OBJECTIVES|DESIGN 1|JUSTIFICATION|
+|OBJECTIVES|DESIGN 4|JUSTIFICATION|
 |----------|--------|-------------|
 |COMPACTIBILITY| - | chances of carriable is less than datum|
 |BACKUP BATTERY| + |the power is more consuming than datum|
