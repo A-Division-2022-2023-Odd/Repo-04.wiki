@@ -44,10 +44,12 @@ Working priciple:
 
 
 DESIGN 2:MECHANISM USED:
-![WhatsApp Image 2022-12-26 at 8 59 53 AM](https://user-images.githubusercontent.com/119793429/209503814-8806d2ba-ca6f-4e6f-ab8e-ee63b2b257d8.jpeg)
+![WhatsApp Image 2022-12-26 at 10 33 57 AM (1)](https://user-images.githubusercontent.com/119793429/209508879-a30306a1-e58c-4e28-b880-f2315380923d.jpeg)
+
 
 DESIGN 3:MECHANISM USED:
-![WhatsApp Image 2022-12-26 at 8 59 53 AM](https://user-images.githubusercontent.com/119793429/209503952-0dbebefb-b73d-4cf1-94f3-9101c753389d.jpeg)
+![WhatsApp Image 2022-12-26 at 8 59 53 AM](https://user-images.githubusercontent.com/119793429/209508268-71ddcf17-df48-4c33-9a17-5f4027ba645f.jpeg)
+
 
 
 DESIGN 4:MECHANISM USED:
