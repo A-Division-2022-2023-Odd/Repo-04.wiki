@@ -9,6 +9,8 @@ WHAT IS MACHINE ?
 A machine is a physical system using power to apply forces and control movement to perform an action. The term is commonly applied to artificial devices, such as those employing engines or motors, but also to natural biological macromolecules, such as molecular machines.
 
 
+There are cloth folding machines which costs more and are not affordable , designing a machine which is affordable for small scale industries fulfil the needs.
+
 Problem identified :  
 
 *Manual methods involves more stress and strain , also requires skills.
@@ -47,6 +49,17 @@ MAJOR DESIGN POINTS CONSIDERS
 So that small scale industries , house holds and hostel and afford the machines
 
 6. it reduces the human effort
+
+
+COMPONENTS USED --
+
+1.DC MOTORS | 2 |
+2.SPUR GEARS | 3|
+3.FLIP (FOAM) BOARDS|3|
+4.SUPPORT GUIDE BARS|4|
+5.CONTROL PANEL TO ON/OFF
+6.ARDINO BOARD
+7.JUMPER WIRES
 
 
 
