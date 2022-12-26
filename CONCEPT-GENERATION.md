@@ -25,24 +25,7 @@
 
 DESIGN 1 JUSTIFICATION:
 |OBJECTIVES|DESIGN 1|JUSTIFICATION|
-|----------|--------|-------------|
-|COMPACTIBILITY||<html>
-<body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
-
-Task 3 : Justification for the scores given
---
-Design No.1 | Objective | Score Allocated | Justification for the Score |   |  
- | compactibility| |0| |similar to the datum |     
-|backup battery | |0 | |similar to the datum |   
-|  Portability | | 0 | |weight of the machine is more |   
-| semi automatic | - | |more use of manual working |  |  
-|Cost | 0 | the exceed amount is more |   |  
-
-</body>
-</html>
-<body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+|----------|- ------|---------|   
 
 Task 3 : Justification for the scores given
 --
@@ -52,15 +35,7 @@ Design No.1  | Objective | Score Allocated | Justification for the Score |   | 
 |Portability | 0 | |weight of the machine is more |     
 |semi automatic | - | |more use of manual working |     
 |Cost | 0 | |the exceed amount is more |   |  
-
-
-|BACKUP BATTERY||
-|PORTABILITY||
-|SEMI-AUTOMATIC||
-|COST|
-|SCORE+||
-|SCORE-||
-|TOTAL ||
+|score|
 
 DESIGN 2 JUSTIFICATION:
 |OBJECTIVES|DESIGN 1|JUSTIFICATION| for the score|
@@ -100,11 +75,11 @@ DESIGN 3 JUSTIFICATION:
 DESIGN 4 JUSTIFICATION:
 |OBJECTIVES|DESIGN 1|JUSTIFICATION|
 |----------|--------|-------------|
-|COMPACTIBILITY|
-|BACKUP BATTERY|
-|PORTABILITY|
-|SEMI-AUTOMATIC|
-|COST|
+|COMPACTIBILITY| - | chances of carriable is less than datum|
+|BACKUP BATTERY| + |the power is more consuming than datum|
+|PORTABILITY| 0 | less chances of portable |
+|SEMI-AUTOMATIC| 0 | similar to the datum |
+|COST| 0 | similar to the datum |
 |SCORE+||
 |SCORE-||
 |TOTAL ||
