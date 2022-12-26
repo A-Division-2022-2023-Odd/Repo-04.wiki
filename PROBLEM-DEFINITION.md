@@ -23,7 +23,8 @@ Nowadays, cloth is basic need for everyone.since, cloth folding is much tedious 
 16 | any indication required at the end of the folding completion? | yes |function |  
 17 | do u want any indication to check the warm or wet condition of the cloth? |yes|function|
 
-        Table 2: Observation from a literature survey
+        BASIC SURVEY 
+Table 2: Observation from a literature survey
 
 Sl.No | Observation from Surveys | Requirements |
 -- | -- | --
