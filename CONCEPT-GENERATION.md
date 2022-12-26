@@ -32,14 +32,13 @@ DESIGN 1 JUSTIFICATION:
 
 Task 3 : Justification for the scores given
 --
-Design No. | Objective | Score Allocated | Justification for the Score |   |  
-1 | compactibility | 0 | similar to the datum |   |  
-backup battery | 0 | similar to the datum |   |  
-Portability | 0 | weight of the machine is more |   |  
-semi automatic | - | more use of manual working |   |  
-Cost | 0 | the exceed amount is more |   |  
+Design No.1 | Objective | Score Allocated | Justification for the Score |   |  
+ | compactibility| |0| |similar to the datum |     
+|backup battery | |0 | |similar to the datum |   
+|  Portability | | 0 | |weight of the machine is more |   
+| semi automatic | - | |more use of manual working |  |  
+|Cost | 0 | the exceed amount is more |   |  
 
-<!--EndFragment-->
 </body>
 </html>
 <body>
@@ -47,16 +46,14 @@ Cost | 0 | the exceed amount is more |   |  
 
 Task 3 : Justification for the scores given
 --
-Design No. | Objective | Score Allocated | Justification for the Score |   |  
-1 | compactibility | 0 | similar to the datum |   |  
-backup battery | 0 | similar to the datum |   |  
-Portability | 0 | weight of the machine is more |   |  
-semi automatic | - | more use of manual working |   |  
-Cost | 0 | the exceed amount is more |   |  
+Design No.1  | Objective | Score Allocated | Justification for the Score |   |  
+ | compactibility| | 0| | similar to the datum |     
+|backup battery| | 0 | |similar to the datum |     
+|Portability | 0 | |weight of the machine is more |     
+|semi automatic | - | |more use of manual working |     
+|Cost | 0 | |the exceed amount is more |   |  
 
-<!--EndFragment-->
-</body>
-</html>
+
 |BACKUP BATTERY||
 |PORTABILITY||
 |SEMI-AUTOMATIC||
@@ -66,24 +63,20 @@ Cost | 0 | the exceed amount is more |   |  
 |TOTAL ||
 
 DESIGN 2 JUSTIFICATION:
-|OBJECTIVES|DESIGN 1|JUSTIFICATION|
+|OBJECTIVES|DESIGN 1|JUSTIFICATION| for the score|
 |----------|--------|-------------|
-|COMpactibility|<html>
-<body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+|COMpactibility|
 
 Task 3 : Justification for the scores given
 --
-Design No. | Objective | Score Allocated | Justification for the Score |   |  
-1 | compactibility |  
+Design No.1 | Objective | Score Allocated | Justification for the Score |   |  
+ | compactibility |  
 backup battery | |  
 Portability |   
 semi automatic |  
 Cost | |  
 
-<!--EndFragment-->
-</body>
-</html>
+
 |BACKUP BATTERY|
 |PORTABILITY|
 |SEMI-AUTOMATIC|
