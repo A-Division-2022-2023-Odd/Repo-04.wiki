@@ -37,10 +37,10 @@ DESIGN 1 JUSTIFICATION:
 |BACKUP BATTERY| 0| similar to the datum  |
 |PORTABILITY|0|weight of the is more|
 |SEMI-AUTOMATIC|- | more usage of manual took place  |
-|COST|DATUM|for refernce|   
-|score + |
-|score - |
-|total |
+|COST|0|the exceed amount is more|   
+|score +|0 |
+|score -|-6 |
+|total |-6|
 
 DESIGN 2 JUSTIFICATION:
 |OBJECTIVES|DESIGN 2|JUSTIFICATION| 
@@ -50,9 +50,9 @@ DESIGN 2 JUSTIFICATION:
 |PORTABILITY|DATUM for reference||
 |SEMI-AUTOMATIC|DATUM | for reference  |
 |COST|DATUM|for reference|  
-|SCORE+||
-|SCORE-||
-|TOTAL ||
+|SCORE+|for refernce|
+|SCORE-|for refernce|
+|TOTAL |for reference|
 
 DESIGN 3 JUSTIFICATION:
 |OBJECTIVES|DESIGN 3|JUSTIFICATION|
@@ -62,9 +62,9 @@ DESIGN 3 JUSTIFICATION:
 |PORTABILITY| 0 |similar to the datum|
 |SEMI-AUTOMATIC| 0 |  the system is complicated |
 |COST| 0 |it is okay| 
-|SCORE+||
-|SCORE-||
-|TOTAL ||
+|SCORE+|13|
+|SCORE-|-6|
+|TOTAL |7|
 
 DESIGN 4 JUSTIFICATION:
 |OBJECTIVES|DESIGN 4|JUSTIFICATION|
@@ -74,9 +74,9 @@ DESIGN 4 JUSTIFICATION:
 |PORTABILITY| 0 | less chances of portable |
 |SEMI-AUTOMATIC| 0 | similar to the datum |
 |COST| 0 | similar to the datum |
-|SCORE+||
-|SCORE-||
-|TOTAL ||
+|SCORE+|5|
+|SCORE-|-9|
+|TOTAL |-4|
 
 ## 3.4 SELEECTED DESIGN:
 ![WhatsApp Image 2022-12-26 at 8 59 53 AM](https://user-images.githubusercontent.com/119793429/209559640-055a4bf9-325f-4cc4-9541-c91893be7c1f.jpeg)
