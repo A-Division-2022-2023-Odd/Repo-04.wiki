@@ -31,6 +31,8 @@ DESIGN 2:MECHANISM USED:
 ![WhatsApp Image 2022-12-26 at 8 59 53 AM](https://user-images.githubusercontent.com/119793429/209503814-8806d2ba-ca6f-4e6f-ab8e-ee63b2b257d8.jpeg)
 
 DESIGN 3:MECHANISM USED:
+![WhatsApp Image 2022-12-26 at 8 59 53 AM](https://user-images.githubusercontent.com/119793429/209503952-0dbebefb-b73d-4cf1-94f3-9101c753389d.jpeg)
+
 
 DESIGN 4:MECHANISM USED:
 
