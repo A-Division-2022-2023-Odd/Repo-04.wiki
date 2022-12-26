@@ -29,6 +29,8 @@ SOLUTION AFTER DISCUSSION
 *Using there cloth folding  machine can help you quickly solve the trouble of folding piles of clothing .
 
 
+
+
 MAJOR DESIGN POINTS CONSIDERS 
 
 1.Simple design
