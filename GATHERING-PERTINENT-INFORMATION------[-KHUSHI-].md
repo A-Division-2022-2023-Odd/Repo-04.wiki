@@ -5,6 +5,8 @@ NEED STATEMENT : VINDHYA HOSTEL WANTS A CLOTH FOLDING MACHINE TO CLOTHS
 
 
 
+WHAT IS MACHINE ?
+A machine is a physical system using power to apply forces and control movement to perform an action. The term is commonly applied to artificial devices, such as those employing engines or motors, but also to natural biological macromolecules, such as molecular machines.
 
 
 Problem identified :  
@@ -18,7 +20,7 @@ Problem identified :
 Wrinkled and non uniform size of the cloths and many more
 
 
-SOLUTION AFTER DISCUSSION
+ABOUT THE MACHINE .
 
 *Simple steps can quickly make the clothes flatter and neater, and fold all the clothes into a perfect uniform size.
 
