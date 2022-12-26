@@ -25,7 +25,7 @@
 
 DESIGN 1 JUSTIFICATION:
 |OBJECTIVES|DESIGN 1|JUSTIFICATION|
-|----------|- --------|--------| 
+|----------|--------|-------------| 
 |COMPACTIBILITY| | |
 |BACKUP BATTERY|  |  |
 |PORTABILITY| ||
@@ -36,7 +36,7 @@ DESIGN 1 JUSTIFICATION:
 |total |
 
 DESIGN 2 JUSTIFICATION:
-|OBJECTIVES|DESIGN 1|JUSTIFICATION| for the score|
+|OBJECTIVES|DESIGN 1|JUSTIFICATION| 
 |----------|--------|-------------|
 |COMPACTIBILITY| | |
 |BACKUP BATTERY|  |  |
