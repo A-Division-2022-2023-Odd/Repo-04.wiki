@@ -25,8 +25,7 @@
 
 DESIGN 1 JUSTIFICATION:
 |OBJECTIVES|DESIGN 1|JUSTIFICATION|
-|----------|- --------|--------|
-|COMPAR  
+|----------|- --------|--------|  
 |score + |
 |score - |
 |total |
