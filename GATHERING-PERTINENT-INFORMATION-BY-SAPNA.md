@@ -16,5 +16,6 @@ COMPONENTS WHICH ARE USED TO BUID THE MACHINE:
 PROCESS OF MACHINE:
 when we put cloth for example short shirt on the flip board and switch on the button the stars to work it will take three flips to fold a cloth 
 after completion of the folding of the shirt it indicate us by producing beef sound. the machine will fold one cloth in minimum  time and the machine is portable we took take it from place to place it also save the time of persons
-![https://youtu.be/wa4NP4a70ug](https://youtu.be/wa4PN4a70ug)   
+
+[https://youtu.be/wa4NP4a70ug](https://youtu.be/wa4PN4a70ug)   
  
