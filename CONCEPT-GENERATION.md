@@ -83,6 +83,13 @@ DESIGN 4 JUSTIFICATION:
 
 DESIGN NUMBER:1
 ## 3.5 PRODUCT ARCHITECTURE:
+## SYSTEM IDENTIFIED
+|sl.no|STSTEM|
+|1|sensing unit|
+|2|folding unit|
+|3|dispencing unit|
+|4|refilling unit|
+
 ## 3.6 INTERACTION DETAILS:
 |SUBSYSTEM 1|SUBSYSTEM 2|SUBSYSTEM 3|SUBSYSTEM 4|
 |-----------|-----------|-----------|-----------|
