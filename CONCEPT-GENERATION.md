@@ -85,6 +85,7 @@ DESIGN NUMBER:1
 ## 3.5 PRODUCT ARCHITECTURE:
 ## SYSTEM IDENTIFIED
 |sl.no|STSTEM|
+|-----|------| 
 |1|sensing unit|
 |2|folding unit|
 |3|dispencing unit|
