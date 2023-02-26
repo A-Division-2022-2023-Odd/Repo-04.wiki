@@ -1,3 +1,3 @@
 EMBODIED ENERGY CALLCULATIONS
 |CONSUMABLES|SPECIFICATIONS AS PER BOM|QUANTITY|TOTAL|UNIY EMBODIED ENERGY|TOTAL EMBODIED ENERGY|
-|----------|-----------------|-------|-------|------|--------|
+|----------|LEGTH(m)|WIDTH(m)|THICKNESS|VOLUME|WEIGHT|-----------------|-------|-------|------|--------|
