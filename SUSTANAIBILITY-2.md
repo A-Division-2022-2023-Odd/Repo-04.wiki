@@ -1,7 +1,7 @@
 EMBODIED ENERGY CALLCULATIONS
 AS PER THE SPECIFICATIONS OF BILL OF MATERIALS
 |CONSUMABLES|LENGTH(m)|WIDTH(m)|THICKNESS(m)|VOLUME(m^3)|WEIGHT(kg)|QUANTITY|TOTAL in (kg)|UNIT EMBODIED ENERGY(MJ/kg)|TOTAL EMBODIED ENERGY(MJ)|
-|-----------|----|------|--------|-----|--------------------|---------------------|-----|-------|---------|
+|-----------|--|------|--------|-----|--------------------|---------------------|-----|-------|---------|
 |FOAM SHEET|0.60|0.30|0.04|0.108|6.69|2| 13.3| 85|260.90|
 |HINGES|--|--|--|--|0.032|5|0..249|153|38.097|
 |L-CLAMP|--|--|--|--|0.024|8|1.51|153|231.103|
