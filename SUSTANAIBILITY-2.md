@@ -4,14 +4,14 @@ AS PER THE SPECIFICATIONS OF BILL OF MATERIALS
 |-----------|--|------|--------|-----|--------------------|---------------------|-----|-------|---------|
 |FOAM SHEET|0.60|0.30|0.04|0.108|6.69|2| 13.3| 85|260.90|
 |HINGES|--|--|--|--|0.032|5|0..249|153|38.097|
-|L-CLAMP|--|--|--|--|0.024|8|1.51|153|231.103|
+|L-CLAMP|--|--|--|--|0.024|8|1.51|153|234.09|
 |NUT & BOLT|--|--|--|--|0.003|16|0.048|153|7.344|
 
 ###  Alternate solution is using acrylic sheet of same measurements of as foam board
 
 |CONSUMABLES|LENGTH(m)|WIDTH(m)|THICKNESS(m)|VOLUME(m^3)|WEIGHT(kg)|QUANTITY|TOTAL in (kg)|UNIT EMBODIED ENERGY(MJ/kg)|TOTAL EMBODIED ENERGY(MJ)|
 |-----------|--|------|--------|-----|--------------------|---------------------|-----|-------|---------|
-|acrylic sheet|0.60|0.30|0.04|0.108|6.69|3|13.3|85|260.90|
+|acrylic sheet|0.60|0.30|0.04|0.108|6.69|3|13.3|117|260.90|
 ### 1. FOAM BOARD
 ###    volume = 0.60 x 0.30 x 0.04= 0.108
 ###     weight = Density x Volume = 1200 x 0.108 = 6.69 kg
